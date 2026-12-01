@@ -31,4 +31,4 @@ jobs:
 
             - name: Check FastAPI imports
               run: |
-                python -c "from main import app; print('FastAPI application loaded successfully)"
+                python -c "from app.main import app; print('FastAPI application loaded successfully')"
