@@ -15,24 +15,6 @@ jobs:
       run:
         working-directory: backend
 
-    
-name: Backend CI
-
-on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
-
-jobs:
-  test:
-    name: Test Backend
-    runs-on: ubuntu-latest
-
-    defaults:
-      run:
-        working-directory: backend
-
     env:
       POSTGRES_DB: test_db
       POSTGRES_USER: test_user
@@ -60,4 +42,3 @@ jobs:
       - name: Check FastAPI imports
         run: |
           python -c "from main import app; print('FastAPI application loaded successfully')"
-          
